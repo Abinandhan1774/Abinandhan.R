@@ -1,0 +1,46 @@
+
+import torch
+
+from model.transformer import Transformer
+
+
+# Model configuration
+model = Transformer(
+    vocab_size=10,
+    embedding_dim=32,
+    num_heads=4,
+    hidden_dim=64
+)
+
+# Load saved model
+model.load_state_dict(
+    torch.load(
+        "outputs/transformer_model.pth",
+        map_location="cpu",
+        weights_only=True
+    )
+)
+
+model.eval()
+
+# Test input
+source = torch.tensor([[3, 5, 4, 6]])
+
+bos = torch.ones(1, 1, dtype=torch.long)
+
+decoder_input = torch.cat(
+    [bos, source[:, :-1]], dim=1
+)
+
+# Make prediction
+with torch.no_grad():
+
+    output = model(source, decoder_input)
+
+    prediction = torch.argmax(output, dim=-1)
+
+print("Model loaded successfully!")
+
+print("Input:", source.tolist()[0])
+
+print("Prediction:", prediction.tolist()[0])
