@@ -1,6 +1,7 @@
+.vscode/
 venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .env
 outputs/
 *.pth
