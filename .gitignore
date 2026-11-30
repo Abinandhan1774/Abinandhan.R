@@ -1,5 +1,8 @@
 .vscode/
+!Transformer_Architecture/.vscode/
+!Transformer_Architecture/.vscode/settings.json
 venv/
+.venv/
 __pycache__/
 *.py[cod]
 .env
