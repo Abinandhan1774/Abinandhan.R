@@ -1,82 +1,113 @@
-# GenAI Projects Portfolio
+# Transformer Architecture Using PyTorch
 
-Welcome to my Generative AI development portfolio. This repository contains my hands-on projects built while learning Python, PyTorch, Generative AI, and Retrieval-Augmented Generation (RAG).
+## Project Overview
 
-## Projects
+This project implements a beginner-friendly Transformer architecture using Python and PyTorch.
 
-### 1. Transformer Architecture Using PyTorch
+It demonstrates the fundamental components of the Transformer model, including embeddings, positional encoding, attention mechanisms, encoder-decoder architecture, model training, and prediction.
 
-A beginner-friendly implementation of Transformer architecture using Python and PyTorch.
+## Features
 
-**Features**
 - Token Embedding
 - Positional Encoding
 - Self-Attention
 - Multi-Head Attention
 - Feed Forward Network
-- Transformer Encoder and Decoder
-- Model Training and Saving
-- Model Loading and Prediction
+- Transformer Encoder
+- Transformer Decoder
+- Model Training (100 epochs)
+- Model Saving and Loading
+- Prediction
 - Model Parameter Verification
 
-**Technologies:** Python, PyTorch, NumPy, Matplotlib
-
-**Project folder:** `Transformer_Architecture/`
-
-### 2. LangChain RAG Chatbot
-
-A Retrieval-Augmented Generation (RAG) project that loads documents, splits text into chunks, and prepares information for question answering.
-
-**Features**
-- Document loading
-- Text splitting
-- PDF-based knowledge source
-- RAG chatbot implementation
-
-**Technologies:** Python, LangChain
-
-**Project folder:** `LANGCHAIN_RAG_CHATBOT/`
-
-## Technologies and Tools
+## Technologies
 
 - Python
 - PyTorch
-- LangChain
-- RAG
 - NumPy
 - Matplotlib
-- Git and GitHub
-- Visual Studio Code
 
-## Repository Structure
+## Project Structure
 
 ```text
-GenAI-Projects/
-│
-├── LANGCHAIN_RAG_CHATBOT/
-│
-├── Transformer_Architecture/
+Transformer_Architecture/
 │
 ├── model/
+│   └── transformer.py
 │
 ├── outputs/
+│   └── transformer_model.pth
 │
-├── README.md
-└── .gitignore
+├── main.py
+├── predict.py
+├── test_model.py
+├── verify_model.py
+├── requirements.txt
+└── README.md
 ```
 
-## Learning Goals
+## Installation
 
-- Develop Python programming skills.
+### 1. Open the project folder
+
+```powershell
+cd E:\GenAI-Projects\Transformer_Architecture
+```
+
+### 2. Create a virtual environment
+
+```powershell
+python -m venv .venv
+```
+
+### 3. Install dependencies
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+## How to Run
+
+### 1. Train the Transformer model
+
+```powershell
+.\.venv\Scripts\python.exe main.py
+```
+
+This trains the model for 100 epochs and saves the trained weights in the `outputs` folder.
+
+### 2. Test the model
+
+```powershell
+.\.venv\Scripts\python.exe test_model.py
+```
+
+### 3. Generate predictions
+
+```powershell
+.\.venv\Scripts\python.exe predict.py
+```
+
+### 4. Verify model parameters
+
+```powershell
+.\.venv\Scripts\python.exe verify_model.py
+```
+
+## Learning Objectives
+
 - Understand Transformer architecture.
-- Learn attention mechanisms.
-- Build RAG applications.
-- Develop practical Generative AI projects.
+- Learn how attention mechanisms work.
+- Understand encoder and decoder components.
+- Practice model training using PyTorch.
+- Learn how to save, load, and test trained models.
 
-## About Me
+## Project Note
 
-I am a B.Com graduate learning Python and Generative AI, with the goal of becoming a GenAI Developer.
+This is an educational implementation using a simple demonstration task. It is designed for learning fundamental Transformer concepts and is not a production-ready Large Language Model.
 
-I am continuously building practical projects and improving my technical skills.
+## Author
 
-**GitHub:** https://github.com/Abinandhan1774
+Abhinandhan
+
+GitHub: https://github.com/Abinandhan1774
