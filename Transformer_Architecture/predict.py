@@ -1,10 +1,21 @@
 
+from pathlib import Path
+
 import torch
 
 from model.transformer import Transformer
 
 
 # Load trained model
+project_root = Path(__file__).resolve().parent
+model_path = project_root / "outputs" / "transformer_model.pth"
+
+if not model_path.is_file():
+    raise FileNotFoundError(
+        f"Model not found at {model_path}. "
+        "Run main.py first to create outputs/transformer_model.pth."
+    )
+
 model = Transformer(
     vocab_size=10,
     embedding_dim=32,
@@ -14,7 +25,7 @@ model = Transformer(
 
 model.load_state_dict(
     torch.load(
-        "outputs/transformer_model.pth",
+        model_path,
         map_location="cpu",
         weights_only=True
     )
