@@ -1,64 +1,82 @@
+# GenAI Projects Portfolio
 
-# Transformer Architecture Using PyTorch
+Welcome to my Generative AI development portfolio. This repository contains my hands-on projects built while learning Python, PyTorch, Generative AI, and Retrieval-Augmented Generation (RAG).
 
-## Project Overview
+## Projects
+
+### 1. Transformer Architecture Using PyTorch
+
 A beginner-friendly implementation of Transformer architecture using Python and PyTorch.
 
-## Features
+**Features**
 - Token Embedding
 - Positional Encoding
-- Self Attention
+- Self-Attention
 - Multi-Head Attention
 - Feed Forward Network
-- Transformer Encoder
-- Transformer Decoder
-- Model Saving and Loading
-- Prediction output from `test_model.py`
+- Transformer Encoder and Decoder
+- Model Training and Saving
+- Model Loading and Prediction
+- Model Parameter Verification
 
-## Technologies
+**Technologies:** Python, PyTorch, NumPy, Matplotlib
+
+**Project folder:** `Transformer_Architecture/`
+
+### 2. LangChain RAG Chatbot
+
+A Retrieval-Augmented Generation (RAG) project that loads documents, splits text into chunks, and prepares information for question answering.
+
+**Features**
+- Document loading
+- Text splitting
+- PDF-based knowledge source
+- RAG chatbot implementation
+
+**Technologies:** Python, LangChain
+
+**Project folder:** `LANGCHAIN_RAG_CHATBOT/`
+
+## Technologies and Tools
+
 - Python
 - PyTorch
+- LangChain
+- RAG
 - NumPy
 - Matplotlib
+- Git and GitHub
+- Visual Studio Code
 
-## How to Run
-
-### 1. Install dependencies
-
-```powershell
-cd C:\Users\DELL\Documents\Transformer_Architecture
-python -m venv venv
-.\venv\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-VS Code is configured to use `venv\Scripts\python.exe` automatically.
-Run the scripts with the project virtual environment rather than the system
-Python interpreter:
-
-### 2. Initialize and save the model
-
-```powershell
-.\venv\Scripts\python.exe main.py
-```
-
-### 3. Test the model
-
-```powershell
-.\venv\Scripts\python.exe test_model.py
-```
-
-## Project Structure
+## Repository Structure
 
 ```text
-model/         - Transformer components
-data/          - Project data
-outputs/       - Saved model
-main.py        - Initializes and saves the demonstration model
-test_model.py  - Loads and tests the model
+GenAI-Projects/
+│
+├── LANGCHAIN_RAG_CHATBOT/
+│
+├── Transformer_Architecture/
+│
+├── model/
+│
+├── outputs/
+│
+├── README.md
+└── .gitignore
 ```
 
-## Learning Objective
-Understand the fundamental architecture of Transformers and how attention mechanisms process token sequences.
+## Learning Goals
 
-## Note
-This is an educational Transformer implementation using a simple copy-task setup. It is not a production-ready language model. `main.py` currently saves an initialized model; it does not train the model yet.
+- Develop Python programming skills.
+- Understand Transformer architecture.
+- Learn attention mechanisms.
+- Build RAG applications.
+- Develop practical Generative AI projects.
+
+## About Me
+
+I am a B.Com graduate learning Python and Generative AI, with the goal of becoming a GenAI Developer.
+
+I am continuously building practical projects and improving my technical skills.
+
+**GitHub:** https://github.com/Abinandhan1774
